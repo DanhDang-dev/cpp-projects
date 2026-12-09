@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"name": ".vscode",
+			"path": "../.vscode"
+		},
+		{
+			"name": "C++ projects",
+			"path": "."
+		},
+		{
+			"name": "CTDL & GT",
+			"path": "../CTDL & GT"
+		},
+		{
+			"name": "OOP",
+			"path": "../OOP"
+		},
+		{
+			"name": "wecode",
+			"path": "../wecode"
+		},
+		{
+			"name": "Practice",
+			"path": "../Practice"
+		}
+	]
+}
