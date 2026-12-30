@@ -173,8 +173,7 @@ vd:  for( int i = 5; i >= 0; i = i - 1){
   v.pushback();
   * thêm phần tử vào vector v
 
-  sort(first, last);
-  * sắp xếp mảng từ tăng dần đến giảm dần hoặc ngược lại
+  * sort(vitri_dau, vitri_cuoi, ham_so_sanh)
 
   protected:
   * Giống với private, các thành viên protected không thể được truy cập từ bên ngoài.
@@ -214,3 +213,29 @@ vd:  for( int i = 5; i >= 0; i = i - 1){
 
   unordered_set<int> se;
   * y chang set nhưng không xếp theo thứ tự
+
+  auto
+  * tự xác định kiểu dữ liệu
+
+  map<KieuDuLieuKey, KieuDuLieuValue> tenMap;
+  * cấu trúc map:
+    1. Các Key không được trùng nhau.
+    2. Tự động sắp xếp các Key theo thứ tự tăng dần mặc định.
+    3. Mỗi Key tương ứng với một Value.
+  first  = Key
+  second = Value
+
+  unordered_map<int, int> mp;
+  * y chang map nhưng không xếp theo thứ tự
+
+  * Thao tác với hàm string:
+  s.length() = s.size(): số ký tự trong chuỗi
+  s.empty(): kiểm tra chuỗi rỗng
+  dùng toán tử '+' để ghép 2 chuỗi với nhau
+  s.find(" "): tìm ra vị trí đầu tiên của ký tự trong ngoặc
+  s.insert(vị trí chèn chuỗi, "chuỗi chèn")
+  s.erase(vị trí xóa, số ký tự xóa)
+
+  * Thao tác với mảng 1 chiều:
+  Khởi tạo: kiểu dữ liệu* ptr = tên mảng
+  *(ptr + 1): truy cập vị trí thứ hai trong mảng
